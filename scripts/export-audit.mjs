@@ -1,0 +1,16 @@
+import { readFile, writeFile } from "node:fs/promises";
+import ts from "typescript";
+import vm from "node:vm";
+const source = await readFile("app/structural-audit/data.ts", "utf8");
+const js = ts.transpile(source, { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 });
+const box = { exports: {} }; vm.runInNewContext(js, { exports: box.exports, module: box });
+const entries = box.exports.audits;
+const manifest = JSON.parse(await readFile("screenshot-manifest.json", "utf8").catch(() => '{"institutions":[]}'));
+const manifestById = new Map(manifest.institutions.map(x => [x.id, x]));
+const fields = ["Institution name", "Archetype", "Official website URL", "Exact page/section inspected", "Screenshot evidence filename", "Observed structural pattern", "What can be adapted for Kshetra Consulting", "Applicable template number", "Rationale", "Verification status"];
+const rows = entries.map(e => { const shots = manifestById.get(e.id)?.screenshots?.filter(s=>s.saved).map(s=>s.filename).join("; ") || ""; return [e.name,e.archetype,e.url,e.section,shots,e.observation,e.adapt,e.templates.join("; "),e.rationale,e.verification]; });
+const csv = [fields,...rows].map(row=>row.map(v=>`"${String(v).replaceAll('"','""')}"`).join(",")).join("\r\n");
+await writeFile("structural-audit.csv", "\ufeff"+csv, "utf8");
+const md = ["# Structural Audit Matrix", "", "Research basis: live website pages opened in the research browser on 20 December 2026. A status of `verified` means the cited page structure was visible during inspection. It does not validate any organisation's own impact claims. Screenshot files are listed only after Playwright reports a successful save. The assignment PDF was not found in the project workspace.", "", ...entries.flatMap(e=>{ const shots=manifestById.get(e.id)?.screenshots?.filter(s=>s.saved).map(s=>`[${s.filename}](./public/audit-evidence/${s.filename})`).join(", ") || "No successfully saved evidence yet."; return [`## ${String(e.id).padStart(2,"0")}. ${e.name}`, "", `- **Archetype:** ${e.archetype}`, `- **Official URL:** <${e.url}>`, `- **Inspected:** ${e.section}`, `- **Templates:** ${e.templates.join(", ")}`, `- **Verification:** ${e.verification}`, `- **Screenshots:** ${shots}`, "", `**Observed pattern.** ${e.observation}`, "", `**Kshetra application.** ${e.adapt}`, "", `**Rationale.** ${e.rationale}`, ""]; })].join("\n");
+await writeFile("structural-audit.md", md, "utf8");
+console.log(`Exported ${entries.length} rows to CSV and Markdown.`);

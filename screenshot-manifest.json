@@ -1,0 +1,678 @@
+{
+  "generatedAt": "2026-12-20T07:57:17.553Z",
+  "viewport": "1440x900",
+  "institutions": [
+    {
+      "id": 1,
+      "slug": "ylac-cohort",
+      "requestedUrl": "https://theylacproject.com/cohort-led",
+      "finalUrl": "https://theylacproject.com/cohort-led?__cf_chl_rt_tk=Ct1FmgrLlxArNjwD15HluJqE_JqpJ2qTzoGsYhppoWxOWT1iw1ik4J96sDTowS9a6hGRavSR2WK7qrU_Hen1-JfzLX12fOfjW0Ek-DmwXymTOnf5OyOJCFSKIxe9rw0u_Ad3eedxbj493uTflgBYAro39QY8FJitNnVPlA6FipxhL70",
+      "status": "http-error-screenshot-saved",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "01-ylac-cohort-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "01-ylac-cohort-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "01-ylac-cohort.png",
+          "kind": "relevant section",
+          "section": "theylacproject.com",
+          "saved": true
+        }
+      ],
+      "httpStatus": 403,
+      "title": "Just a moment..."
+    },
+    {
+      "id": 2,
+      "slug": "thenudge-people-partners",
+      "requestedUrl": "https://www.thenudge.org/people-and-partners/",
+      "finalUrl": "https://www.thenudge.org/people-and-partners/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "02-thenudge-people-partners-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "02-thenudge-people-partners-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "02-thenudge-people-partners.png",
+          "kind": "relevant section",
+          "section": "People & Partners",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "The/Nudge- People & Partners"
+    },
+    {
+      "id": 3,
+      "slug": "isdm",
+      "requestedUrl": "https://www.isdm.org.in/",
+      "finalUrl": "https://www.isdm.org.in/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "03-isdm-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "03-isdm-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "03-isdm.png",
+          "kind": "relevant section",
+          "section": "Shaping Leaders For\nIndia's Development",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Reimagining Management for Social Change | ISDM"
+    },
+    {
+      "id": 4,
+      "slug": "sattva",
+      "requestedUrl": "https://www.sattva.co.in/",
+      "finalUrl": "https://www.sattva.co.in/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "04-sattva-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "04-sattva-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "04-sattva.png",
+          "kind": "relevant section",
+          "section": "A decade of green spending. ₹17000 crores of investments.",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Sattva Consulting: A leading global impact and CSR consulting firm in India"
+    },
+    {
+      "id": 5,
+      "slug": "ilss-founders",
+      "requestedUrl": "https://indialeadersforsocialsector.com/ilss-founders/",
+      "finalUrl": "https://indialeadersforsocialsector.com/ilss-founders/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "05-ilss-founders-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "05-ilss-founders-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "05-ilss-founders.png",
+          "kind": "relevant section",
+          "section": "ILSS Founders",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Meet the ILSS Founders Behind India’s Impact Movement"
+    },
+    {
+      "id": 6,
+      "slug": "iihs",
+      "requestedUrl": "https://iihs.co.in/",
+      "finalUrl": "https://iihs.co.in/",
+      "status": "http-error-screenshot-saved",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "06-iihs-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "06-iihs-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "06-iihs.png",
+          "kind": "relevant section",
+          "section": "Sorry, you have been blocked",
+          "saved": true
+        }
+      ],
+      "httpStatus": 403,
+      "title": "Attention Required! | Cloudflare"
+    },
+    {
+      "id": 7,
+      "slug": "tiffin-bdo",
+      "requestedUrl": "https://tiffin.bdo.in/",
+      "finalUrl": "https://tiffin.bdo.in/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "07-tiffin-bdo-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "07-tiffin-bdo-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "07-tiffin-bdo.png",
+          "kind": "relevant section",
+          "section": "THE INDIAN TIFFIN",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "The Indian Tiffin | International newsletter with expert insights on Indian trends"
+    },
+    {
+      "id": 8,
+      "slug": "bdo",
+      "requestedUrl": "https://www.bdo.in/",
+      "finalUrl": "https://www.bdo.in/en-gb/home",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "08-bdo-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "08-bdo-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "08-bdo.png",
+          "kind": "relevant section",
+          "section": "How ready is your business for Ind AS 118?",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "BDO India Services Pvt Ltd | Tax, Tech, Advisory & Assurance - BDO"
+    },
+    {
+      "id": 9,
+      "slug": "atma",
+      "requestedUrl": "https://atma.org.in/",
+      "finalUrl": "https://atma.org.in/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "09-atma-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "09-atma-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "09-atma.png",
+          "kind": "relevant section",
+          "section": "Enabling NGOs towards sustainability and growth",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Atma - An Accelerator for NGOs"
+    },
+    {
+      "id": 10,
+      "slug": "india-partner-network",
+      "requestedUrl": "https://www.indiapartnernetwork.org/registration",
+      "finalUrl": "https://www.indiapartnernetwork.org/registration?lang=en",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "10-india-partner-network-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "10-india-partner-network-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "10-india-partner-network.png",
+          "kind": "relevant section",
+          "section": "Sign up on India Partner Network",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Register Your NGO"
+    },
+    {
+      "id": 11,
+      "slug": "cegis",
+      "requestedUrl": "https://www.cegis.org/",
+      "finalUrl": "https://www.cegis.org/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "11-cegis-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "11-cegis-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "11-cegis.png",
+          "kind": "relevant section",
+          "section": "CENTRE FOR EFFECTIVE GOVERNANCE OF INDIAN STATES",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Home | CEGIS"
+    },
+    {
+      "id": 12,
+      "slug": "india-data-insights",
+      "requestedUrl": "https://indiadatainsights.com/about/",
+      "finalUrl": "https://indiadatainsights.com/about/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "12-india-data-insights-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "12-india-data-insights-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "12-india-data-insights.png",
+          "kind": "relevant section",
+          "section": "about",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "about - India Data Insights"
+    },
+    {
+      "id": 13,
+      "slug": "ieg",
+      "requestedUrl": "https://iegindia.org/",
+      "finalUrl": "https://iegindia.org/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "13-ieg-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "13-ieg-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "13-ieg.png",
+          "kind": "relevant section",
+          "section": "visible page section",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "IEG"
+    },
+    {
+      "id": 14,
+      "slug": "ispp",
+      "requestedUrl": "https://www.ispp.org.in/",
+      "finalUrl": "https://www.ispp.org.in/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "14-ispp-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "14-ispp-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "14-ispp.png",
+          "kind": "relevant section",
+          "section": "India’s Leading Policy School\nCreating Next-Gen Policy Leaders for a Rising India",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Public Policy Courses India | PDM & Executive Programmes | ISPP"
+    },
+    {
+      "id": 15,
+      "slug": "ggi",
+      "requestedUrl": "https://www.globalgovernanceinitiative.org/",
+      "finalUrl": "https://www.globalgovernanceinitiative.org/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "15-ggi-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "15-ggi-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "15-ggi.png",
+          "kind": "relevant section",
+          "section": "100X",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Global Governance Initiative | Management & Fellowship"
+    },
+    {
+      "id": 16,
+      "slug": "cppr",
+      "requestedUrl": "https://www.cppr.in/fellows",
+      "finalUrl": "https://www.cppr.in/fellows/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "16-cppr-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "16-cppr-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "16-cppr.png",
+          "kind": "relevant section",
+          "section": "Fellows",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Fellows - Centre for Public Policy Research (CPPR)"
+    },
+    {
+      "id": 17,
+      "slug": "orf",
+      "requestedUrl": "https://www.orfonline.org/",
+      "finalUrl": "https://www.orfonline.org/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "17-orf-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "17-orf-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "17-orf.png",
+          "kind": "relevant section",
+          "section": "visible page section",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Observer Research Foundation | Ideas | Forums | Leadership | Impact"
+    },
+    {
+      "id": 18,
+      "slug": "impri",
+      "requestedUrl": "https://www.impriindia.com/",
+      "finalUrl": "https://www.impriindia.com/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "18-impri-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "18-impri-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "18-impri.png",
+          "kind": "relevant section",
+          "section": "IMPRI #WebPolicyLearning",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "IMPRI Home - Impact And Policy Research Institute (IMPRI)"
+    },
+    {
+      "id": 19,
+      "slug": "aspen",
+      "requestedUrl": "https://www.aspeninstitute.org/",
+      "finalUrl": "https://www.aspeninstitute.org/?__cf_chl_rt_tk=Cs_XTUUTR2f8SDwZzEmv8aLX4bKClIalJ3ISz0nPPaW-EmX_7f269a1jY3wTYbaZtwSr8BJLFmTvzAv6Q8W1fc20pyMH3QV4MRcxQbW2P-6xgaIUEC5UD5kKxKJaYhHUagegjWBvILDTacNZ7Z7LBnHqz4EfKglQqndI3HQS_oubD-0",
+      "status": "http-error-screenshot-saved",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "19-aspen-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "19-aspen-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "19-aspen.png",
+          "kind": "relevant section",
+          "section": "www.aspeninstitute.org",
+          "saved": true
+        }
+      ],
+      "httpStatus": 403,
+      "title": "Just a moment..."
+    },
+    {
+      "id": 20,
+      "slug": "project-deep",
+      "requestedUrl": "https://project-deep.org/",
+      "finalUrl": "https://project-deep.org/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "20-project-deep-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "20-project-deep-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "20-project-deep.png",
+          "kind": "relevant section",
+          "section": "visible page section",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "HomePage - Project Deep"
+    },
+    {
+      "id": 21,
+      "slug": "indus-action",
+      "requestedUrl": "https://indusaction.org/the-what-how-of-our-work/",
+      "finalUrl": "https://indusaction.org/the-what-how-of-our-work/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "21-indus-action-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "21-indus-action-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "21-indus-action.png",
+          "kind": "relevant section",
+          "section": "Our Three Pillars",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Our Model - Indus Action"
+    },
+    {
+      "id": 22,
+      "slug": "dalberg",
+      "requestedUrl": "https://dalberg.com/",
+      "finalUrl": "https://dalberg.com/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "22-dalberg-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "22-dalberg-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "22-dalberg.png",
+          "kind": "relevant section",
+          "section": "visible page section",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Dalberg: Global Consulting Firm"
+    },
+    {
+      "id": 23,
+      "slug": "samhita-teams",
+      "requestedUrl": "https://www.samhita.org/teams",
+      "finalUrl": "https://www.samhita.org/teams",
+      "status": "http-error-screenshot-saved",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "23-samhita-teams-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "23-samhita-teams-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "23-samhita-teams.png",
+          "kind": "relevant section",
+          "section": "404 Not Found",
+          "saved": true
+        }
+      ],
+      "httpStatus": 404,
+      "title": "404 Not Found"
+    },
+    {
+      "id": 24,
+      "slug": "samagra-amrit-series",
+      "requestedUrl": "https://samagragovernance.in/amritseries/",
+      "finalUrl": "https://samagragovernance.in/amritseries/",
+      "status": "captured",
+      "error": null,
+      "screenshots": [
+        {
+          "filename": "24-samagra-amrit-series-desktop.png",
+          "kind": "desktop 1440x900",
+          "saved": true
+        },
+        {
+          "filename": "24-samagra-amrit-series-full.png",
+          "kind": "full page",
+          "saved": true
+        },
+        {
+          "filename": "24-samagra-amrit-series.png",
+          "kind": "relevant section",
+          "section": "visible page section",
+          "saved": true
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Samagra | Transforming Governance"
+    }
+  ]
+}
