@@ -1,4 +1,6 @@
 
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
 import Link from "next/link";
 import {
   Home,
@@ -10,6 +12,21 @@ import {
   Mail,
   ArrowRight,
 } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Project Documentation",
+  description:
+    "Review the Kshetra Consulting website's page hierarchy, audience journeys, content organisation and documentation.",
+  alternates: { canonical: "/documentation" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "Project Documentation | Kshetra Consulting",
+    description:
+      "Review the Kshetra Consulting website's page hierarchy, audience journeys, content organisation and documentation.",
+    url: "/documentation",
+  },
+};
 
 const pages = [
   {
@@ -88,6 +105,7 @@ export default function DocumentationPage() {
             <Link href="/insights">Insights</Link>
             <Link href="/contact">Contact</Link>
           </nav>
+          <MobileNavigation />
         </div>
       </header>
 

@@ -2,11 +2,13 @@
 import type { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
+  const siteUrl = process.env.SITE_URL?.replace(/\/+$/, "") || "http://localhost:3000";
+
   return {
     rules: {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://your-domain.com/sitemap.xml",
+    sitemap: `${siteUrl}/sitemap.xml`,
   };
 }

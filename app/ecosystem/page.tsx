@@ -1,4 +1,21 @@
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Ecosystem and Partner Hub",
+  description:
+    "Explore an ecosystem model with distinct partner entry points and pathways for advisory and implementation work.",
+  alternates: { canonical: "/ecosystem" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "Ecosystem and Partner Hub | Kshetra Consulting",
+    description:
+      "Explore an ecosystem model with distinct partner entry points and pathways for advisory and implementation work.",
+    url: "/ecosystem",
+  },
+};
 
 const initiatives = [
   {
@@ -43,6 +60,7 @@ export default function EcosystemPage() {
             <Link href="/work">Our Work</Link>
             <Link href="/about">About</Link>
           </nav>
+          <MobileNavigation />
           <Link href="/contact" className="text-sm border border-[#263B32] px-4 py-2 rounded-full">Start a conversation ↗</Link>
         </div>
       </header>

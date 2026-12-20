@@ -1,0 +1,6 @@
+{
+  "expectedRoot": "http://localhost:3000/",
+  "observedRootOgUrl": "http://localhost:3000",
+  "parsedObservedPath": "/",
+  "rootPathMatches": true
+}

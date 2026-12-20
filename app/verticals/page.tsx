@@ -1,4 +1,6 @@
 
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -10,6 +12,21 @@ import {
   Truck,
   GraduationCap,
 } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Sectors and Service Architecture",
+  description:
+    "Explore the sectors and service areas used to organise Kshetra Consulting's institutional work.",
+  alternates: { canonical: "/verticals" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "Sectors and Service Architecture | Kshetra Consulting",
+    description:
+      "Explore the sectors and service areas used to organise Kshetra Consulting's institutional work.",
+    url: "/verticals",
+  },
+};
 
 const verticals = [
   {
@@ -96,6 +113,7 @@ export default function VerticalsPage() {
               Contact
             </Link>
           </nav>
+          <MobileNavigation />
 
           <Link
             href="/#contact"

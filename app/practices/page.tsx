@@ -1,4 +1,6 @@
 
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -7,6 +9,21 @@ import {
   Network,
   CheckCircle2,
 } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Consulting Practices",
+  description:
+    "Explore three connected consulting practices spanning institutional strategy, systems and delivery, and research and learning.",
+  alternates: { canonical: "/practices" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "Consulting Practices | Kshetra Consulting",
+    description:
+      "Explore three connected consulting practices spanning institutional strategy, systems and delivery, and research and learning.",
+    url: "/practices",
+  },
+};
 
 const practices = [
   {
@@ -71,6 +88,7 @@ export default function PracticesPage() {
             <Link href="/#about">About</Link>
             <Link href="/#contact">Contact</Link>
           </nav>
+          <MobileNavigation />
 
           <Link
             href="/#contact"

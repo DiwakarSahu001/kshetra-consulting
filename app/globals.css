@@ -24,3 +24,14 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@layer utilities {
+  :is(.text-xs, .text-sm, .text-base, .text-lg)[class~="text-[#85897F]"],
+  :is(.text-xs, .text-sm, .text-base, .text-lg)[class~="text-[#777B72]"] {
+    color: #62675f;
+  }
+
+  :is(.text-xs, .text-sm, .text-base, .text-lg)[class~="text-[#A66A43]"] {
+    color: #87502f;
+  }
+}

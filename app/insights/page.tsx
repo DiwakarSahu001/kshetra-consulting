@@ -1,6 +1,23 @@
 
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
 import Link from "next/link";
-import { ArrowUpRight, BookOpen, FileText, Search } from "lucide-react";
+import { ArrowUpRight, BookOpen, FileText } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Insights and Sample Publications",
+  description:
+    "Explore sample publications and perspectives on public policy, governance, delivery systems, research and learning.",
+  alternates: { canonical: "/insights" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "Insights and Sample Publications | Kshetra Consulting",
+    description:
+      "Explore sample publications and perspectives on public policy, governance, delivery systems, research and learning.",
+    url: "/insights",
+  },
+};
 
 const insights = [
   {
@@ -50,6 +67,7 @@ export default function InsightsPage() {
             <Link href="/about">About</Link>
             <Link href="/insights" className="text-[#A66A43]">Insights</Link>
           </nav>
+          <MobileNavigation />
           <Link href="/contact" className="hidden border border-[#293B32] px-5 py-3 text-sm sm:block">Start a Conversation ↗</Link>
         </div>
       </header>
@@ -69,10 +87,10 @@ export default function InsightsPage() {
       <section className="border-y border-[#DCDDD5] bg-[#EEEFE9] px-6 py-7">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-3 text-sm text-[#555B52]">
-            <Search size={17} /> Explore knowledge themes
+            Themes represented in these sample publications
           </div>
           <div className="flex flex-wrap gap-2 text-xs">
-            {["All insights", "Public policy", "Enterprise", "Systems change", "Sustainability"].map((tag) => (
+            {["Public policy", "Enterprise", "Systems change", "Sustainability"].map((tag) => (
               <span key={tag} className="border border-[#D0D2C9] px-4 py-2">{tag}</span>
             ))}
           </div>
@@ -99,8 +117,8 @@ export default function InsightsPage() {
               <h3 className="mt-4 text-2xl font-semibold leading-snug">{item.title}</h3>
               <p className="mt-4 flex-1 leading-7 text-[#6B7067]">{item.description}</p>
               <div className="mt-8 border-t border-[#E1E2DB] pt-5">
-                <span className="inline-flex items-center gap-2 text-sm text-[#A66A43]">
-                  {`Knowledge brief 0${index + 1}`} <ArrowUpRight size={16} />
+                <span className="text-sm text-[#85897F]">
+                  {`Knowledge brief 0${index + 1}`}
                 </span>
               </div>
             </article>

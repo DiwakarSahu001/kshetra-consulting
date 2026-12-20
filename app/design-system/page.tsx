@@ -1,4 +1,6 @@
 
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -7,6 +9,21 @@ import {
   CheckCircle2,
   FileText,
 } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Design System",
+  description:
+    "Explore the Kshetra Consulting site's typography, color palette, spacing system and reusable interface components.",
+  alternates: { canonical: "/design-system" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "Design System | Kshetra Consulting",
+    description:
+      "Explore the Kshetra Consulting site's typography, color palette, spacing system and reusable interface components.",
+    url: "/design-system",
+  },
+};
 
 const colors = [
   { name: "Primary Forest", hex: "#263B32", className: "bg-[#263B32]" },
@@ -41,6 +58,7 @@ export default function DesignSystemPage() {
             <Link href="/about">About</Link>
             <Link href="/contact">Contact</Link>
           </nav>
+          <MobileNavigation />
         </div>
       </header>
 

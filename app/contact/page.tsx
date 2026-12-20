@@ -1,7 +1,24 @@
 
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
 import Link from "next/link";
 import InquiryForm from "./InquiryForm";
 import { Mail, MapPin, MessageSquare } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Contact",
+  description:
+    "Get in touch with Kshetra Consulting to discuss institutional strategy, service delivery, research and learning.",
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "Contact | Kshetra Consulting",
+    description:
+      "Get in touch with Kshetra Consulting to discuss institutional strategy, service delivery, research and learning.",
+    url: "/contact",
+  },
+};
 
 export default function ContactPage() {
   return (
@@ -21,6 +38,7 @@ export default function ContactPage() {
             <Link href="/work">Our Work</Link>
             <Link href="/about">About</Link>
           </nav>
+          <MobileNavigation />
 
           <Link href="/contact" className="text-sm text-[#A66A43]">
             Contact
@@ -35,7 +53,7 @@ export default function ContactPage() {
           </p>
 
           <h1 className="mt-7 text-5xl font-semibold leading-tight md:text-7xl">
-            Let's work through
+            Let&apos;s work through
             <span className="text-[#A66A43]"> what matters.</span>
           </h1>
 
@@ -51,7 +69,7 @@ export default function ContactPage() {
               <div>
                 <p className="font-semibold">Email</p>
                 <p className="mt-1 text-sm text-[#777B72]">
-                  Use the organisation's verified contact email here.
+                  Use the organisation&apos;s verified contact email here.
                 </p>
               </div>
             </div>

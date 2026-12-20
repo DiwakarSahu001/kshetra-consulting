@@ -2,7 +2,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://your-domain.com";
+  const baseUrl = process.env.SITE_URL?.replace(/\/+$/, "") || "http://localhost:3000";
 
   const routes = [
     "",
@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/fellowship",
     "/ecosystem",
     "/architecture",
+    "/structural-audit",
     "/work/district-service-delivery",
     "/work/msme-transformation",
   ];

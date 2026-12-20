@@ -1,4 +1,7 @@
 
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
+import Link from "next/link";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -7,10 +10,24 @@ import {
   Database,
   Globe2,
   Landmark,
-  Menu,
   Network,
   ShieldCheck,
 } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Strategy, Systems and Delivery | Kshetra Consulting",
+  description:
+    "Explore Kshetra Consulting's approach to institutional strategy, consulting practices, systems delivery, research and learning.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "Strategy, Systems and Delivery | Kshetra Consulting",
+    description:
+      "Explore Kshetra Consulting's approach to institutional strategy, consulting practices, systems delivery, research and learning.",
+    url: `${process.env.SITE_URL?.replace(/\/+$/, "") || "http://localhost:3000"}/`,
+  },
+};
 
 const practices = [
   {
@@ -68,12 +85,12 @@ export default function Home() {
       {/* HEADER */}
       <header className="border-b border-[#dedfd8] bg-[#f8f8f5]">
         <div className="mx-auto flex max-w-[1240px] items-center justify-between px-6 py-5">
-          <a href="/" className="text-2xl font-bold tracking-tight">
+          <Link href="/" className="text-2xl font-bold tracking-tight">
             KSHETRA<span className="text-[#a47b43]">.</span>
             <span className="ml-2 block text-[9px] font-medium tracking-[0.3em] text-[#777d74]">
               CONSULTING
             </span>
-          </a>
+          </Link>
 
           <nav className="hidden items-center gap-8 text-sm font-medium lg:flex">
             <a href="/practices" className="hover:text-[#a47b43]">
@@ -101,9 +118,7 @@ export default function Home() {
             <ArrowUpRight className="ml-2 inline" size={15} />
           </a>
 
-          <button aria-label="Open navigation" className="lg:hidden">
-            <Menu size={25} />
-          </button>
+          <MobileNavigation breakpoint="lg" />
         </div>
       </header>
 

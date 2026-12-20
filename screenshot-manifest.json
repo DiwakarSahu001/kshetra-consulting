@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-20T07:57:17.553Z",
+  "generatedAt": "2026-12-20T09:13:14.546Z",
   "viewport": "1440x900",
   "institutions": [
     {
       "id": 1,
-      "slug": "ylac-cohort",
-      "requestedUrl": "https://theylacproject.com/cohort-led",
-      "finalUrl": "https://theylacproject.com/cohort-led?__cf_chl_rt_tk=Ct1FmgrLlxArNjwD15HluJqE_JqpJ2qTzoGsYhppoWxOWT1iw1ik4J96sDTowS9a6hGRavSR2WK7qrU_Hen1-JfzLX12fOfjW0Ek-DmwXymTOnf5OyOJCFSKIxe9rw0u_Ad3eedxbj493uTflgBYAro39QY8FJitNnVPlA6FipxhL70",
-      "status": "http-error-screenshot-saved",
+      "slug": "ylac-homepage",
+      "requestedUrl": "https://theylacproject.com/",
+      "finalUrl": "https://theylacproject.com/",
+      "status": "verified manually",
       "error": null,
       "screenshots": [
         {
-          "filename": "01-ylac-cohort-desktop.png",
-          "kind": "desktop 1440x900",
-          "saved": true
-        },
-        {
-          "filename": "01-ylac-cohort-full.png",
+          "filename": "01-ylac-homepage-manual.png",
           "kind": "full page",
-          "saved": true
-        },
-        {
-          "filename": "01-ylac-cohort.png",
-          "kind": "relevant section",
-          "section": "theylacproject.com",
-          "saved": true
+          "saved": true,
+          "captureStatus": "manual",
+          "capturedBy": "user",
+          "note": "Manually captured by the user; not a Playwright screenshot."
         }
       ],
-      "httpStatus": 403,
-      "title": "Just a moment..."
+      "title": null,
+      "textInspection": {
+        "method": "User-provided manual homepage observation and screenshot",
+        "status": "verified manually",
+        "checkedAt": "2026-12-20T08:59:05.083Z",
+        "note": "Updated only from the user's pasted homepage observation. A previous Playwright attempt received HTTP 403."
+      },
+      "httpStatus": null,
+      "playwrightHttpStatus": 403,
+      "screenshotStatus": "manual"
     },
     {
       "id": 2,
@@ -107,7 +107,7 @@
         {
           "filename": "04-sattva.png",
           "kind": "relevant section",
-          "section": "A decade of green spending. ₹17000 crores of investments.",
+          "section": "A decade of green spending. Ã¢â€šÂ¹17000 crores of investments.",
           "saved": true
         }
       ],
@@ -140,7 +140,7 @@
         }
       ],
       "httpStatus": 200,
-      "title": "Meet the ILSS Founders Behind India’s Impact Movement"
+      "title": "Meet the ILSS Founders Behind IndiaÃ¢â‚¬â„¢s Impact Movement"
     },
     {
       "id": 6,
@@ -393,7 +393,7 @@
         {
           "filename": "14-ispp.png",
           "kind": "relevant section",
-          "section": "India’s Leading Policy School\nCreating Next-Gen Policy Leaders for a Rising India",
+          "section": "IndiaÃ¢â‚¬â„¢s Leading Policy School\nCreating Next-Gen Policy Leaders for a Rising India",
           "saved": true
         }
       ],
@@ -644,31 +644,41 @@
     },
     {
       "id": 23,
-      "slug": "samhita-teams",
-      "requestedUrl": "https://www.samhita.org/teams",
-      "finalUrl": "https://www.samhita.org/teams",
-      "status": "http-error-screenshot-saved",
+      "slug": "samhita-home",
+      "requestedUrl": "https://samhita.org/",
+      "finalUrl": "https://samhita.org/",
+      "status": "captured-and-text-verified",
       "error": null,
       "screenshots": [
         {
-          "filename": "23-samhita-teams-desktop.png",
+          "filename": "23-samhita-home-desktop.png",
           "kind": "desktop 1440x900",
           "saved": true
         },
         {
-          "filename": "23-samhita-teams-full.png",
+          "filename": "23-samhita-home-full.png",
           "kind": "full page",
           "saved": true
         },
         {
-          "filename": "23-samhita-teams.png",
+          "filename": "23-samhita-home.png",
           "kind": "relevant section",
-          "section": "404 Not Found",
+          "section": "159% increase in annual income for farmers",
           "saved": true
         }
       ],
-      "httpStatus": 404,
-      "title": "404 Not Found"
+      "title": "Samhita-CGF | An irreversible income ladder for millions",
+      "pdfListedUrl": "https://www.samhita.org/teams",
+      "pdfListedUrlStatus": 404,
+      "textInspection": {
+        "method": "Playwright DOM rendered body innerText and h1-h3 headings",
+        "status": "read",
+        "checkedAt": "2026-12-20T09:13:14.539Z",
+        "note": "Samhita homepage text and headings read; the audit observation reflects the homepage inspection. The assignment-listed /teams and alternate /team/ URLs returned 404; no team page was inspected."
+      },
+      "httpStatus": 200,
+      "alternateUrl": "https://samhita.org/team/",
+      "alternateUrlStatus": 404
     },
     {
       "id": 24,

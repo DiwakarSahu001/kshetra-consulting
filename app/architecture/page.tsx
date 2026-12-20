@@ -1,5 +1,22 @@
 
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Information Architecture and CMS Workflow",
+  description:
+    "Review the site's information architecture, structured content model, CMS workflow, SEO approach and implementation status.",
+  alternates: { canonical: "/architecture" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "Information Architecture and CMS Workflow | Kshetra Consulting",
+    description:
+      "Review the site's information architecture, structured content model, CMS workflow, SEO approach and implementation status.",
+    url: "/architecture",
+  },
+};
 
 const architecture = [
   {
@@ -61,6 +78,7 @@ export default function ArchitecturePage() {
             <Link href="/work">Our Work</Link>
             <Link href="/about">About</Link>
           </nav>
+          <MobileNavigation />
           <Link href="/contact" className="text-sm border border-[#263B32] px-4 py-2 rounded-full">
             Get in touch ↗
           </Link>

@@ -1,4 +1,6 @@
 
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -7,6 +9,21 @@ import {
   Landmark,
   Network,
 } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Selected Work and Case Studies",
+  description:
+    "Review illustrative case studies and engagement frameworks for district service delivery and MSME transformation.",
+  alternates: { canonical: "/work" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "Selected Work and Case Studies | Kshetra Consulting",
+    description:
+      "Review illustrative case studies and engagement frameworks for district service delivery and MSME transformation.",
+    url: "/work",
+  },
+};
 
 const caseStudies = [
   {
@@ -82,6 +99,7 @@ export default function WorkPage() {
               About
             </Link>
           </nav>
+          <MobileNavigation />
 
           <Link
             href="/#contact"

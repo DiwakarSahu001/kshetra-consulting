@@ -1,6 +1,23 @@
 
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
 import Link from "next/link";
 import { ArrowUpRight, Compass, Target, Users, Network } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "About",
+  description:
+    "Learn about Kshetra Consulting's purpose, principles and approach to connecting strategic thinking with institutional action.",
+  alternates: { canonical: "/about" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "About | Kshetra Consulting",
+    description:
+      "Learn about Kshetra Consulting's purpose, principles and approach to connecting strategic thinking with institutional action.",
+    url: "/about",
+  },
+};
 
 const principles = [
   {
@@ -45,6 +62,7 @@ export default function AboutPage() {
             <Link href="/about" className="text-[#A66A43]">About</Link>
             <Link href="/contact">Contact</Link>
           </nav>
+          <MobileNavigation />
           <Link href="/contact" className="hidden border border-[#293B32] px-5 py-3 text-sm sm:block">
             Start a Conversation ↗
           </Link>
@@ -152,7 +170,7 @@ export default function AboutPage() {
 
       <section className="mx-auto max-w-7xl px-6 py-20">
         <div className="bg-[#293B32] p-9 text-white md:p-14">
-          <p className="text-xs uppercase tracking-[0.2em] text-[#D5A17B]">Let's Connect</p>
+          <p className="text-xs uppercase tracking-[0.2em] text-[#D5A17B]">Let&apos;s Connect</p>
           <h2 className="mt-5 max-w-2xl text-3xl font-semibold md:text-5xl">
             Have a complex challenge to work through?
           </h2>

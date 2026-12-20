@@ -1,0 +1,299 @@
+{
+  "testedAt": "2026-12-20T12:00:16.636Z",
+  "origin": "isolated production build on port 3012",
+  "browser": "Microsoft Edge via Playwright",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "transitions": [
+    {
+      "from": "/",
+      "to": "/practices",
+      "initial": {
+        "path": "/",
+        "navCount": 1,
+        "toggleCount": 1
+      },
+      "openState": {
+        "expanded": "true",
+        "label": "Close navigation",
+        "targetExists": true,
+        "targetHidden": false,
+        "targetIsSibling": true
+      },
+      "after": {
+        "path": "/practices",
+        "navCount": 2,
+        "toggleCount": 2,
+        "duplicateIds": [],
+        "relations": [
+          {
+            "label": "Open navigation",
+            "expanded": "false",
+            "visible": true,
+            "controls": "_r_0_",
+            "targetExists": true,
+            "targetCount": 1,
+            "targetIsSibling": true,
+            "targetOwner": "Three pillars.\nOne integrated vision."
+          },
+          {
+            "label": "Open navigation",
+            "expanded": "false",
+            "visible": false,
+            "controls": "_R_21avb_",
+            "targetExists": true,
+            "targetCount": 1,
+            "targetIsSibling": true,
+            "targetOwner": "Turning complex challenges into institutional impact."
+          }
+        ],
+        "navs": [
+          {
+            "id": "_r_0_",
+            "hidden": true,
+            "visible": false,
+            "owner": "Three pillars.\nOne integrated vision."
+          },
+          {
+            "id": "_R_21avb_",
+            "hidden": true,
+            "visible": false,
+            "owner": "Turning complex challenges into institutional impact."
+          }
+        ]
+      },
+      "opened": {
+        "expanded": "true",
+        "label": "Close navigation",
+        "targetHidden": false,
+        "targetOwner": "Three pillars.\nOne integrated vision."
+      },
+      "escaped": {
+        "focusedLabel": "Open navigation",
+        "focusedVisible": true,
+        "visibleExpanded": [
+          "false"
+        ]
+      }
+    },
+    {
+      "from": "/structural-audit",
+      "to": "/practices",
+      "initial": {
+        "path": "/structural-audit",
+        "navCount": 1,
+        "toggleCount": 1
+      },
+      "openState": {
+        "expanded": "true",
+        "label": "Close navigation",
+        "targetExists": true,
+        "targetHidden": false,
+        "targetIsSibling": true
+      },
+      "after": {
+        "path": "/practices",
+        "navCount": 2,
+        "toggleCount": 2,
+        "duplicateIds": [],
+        "relations": [
+          {
+            "label": "Open navigation",
+            "expanded": "false",
+            "visible": true,
+            "controls": "_r_0_",
+            "targetExists": true,
+            "targetCount": 1,
+            "targetIsSibling": true,
+            "targetOwner": "Three pillars.\nOne integrated vision."
+          },
+          {
+            "label": "Open navigation",
+            "expanded": "false",
+            "visible": false,
+            "controls": "_R_6lfivb_",
+            "targetExists": true,
+            "targetCount": 1,
+            "targetIsSibling": true,
+            "targetOwner": "How mission-led institutions organise their work."
+          }
+        ],
+        "navs": [
+          {
+            "id": "_r_0_",
+            "hidden": true,
+            "visible": false,
+            "owner": "Three pillars.\nOne integrated vision."
+          },
+          {
+            "id": "_R_6lfivb_",
+            "hidden": true,
+            "visible": false,
+            "owner": "How mission-led institutions organise their work."
+          }
+        ]
+      },
+      "opened": {
+        "expanded": "true",
+        "label": "Close navigation",
+        "targetHidden": false,
+        "targetOwner": "Three pillars.\nOne integrated vision."
+      },
+      "escaped": {
+        "focusedLabel": "Open navigation",
+        "focusedVisible": true,
+        "visibleExpanded": [
+          "false"
+        ]
+      }
+    },
+    {
+      "from": "/work/district-service-delivery",
+      "to": "/practices",
+      "initial": {
+        "path": "/work/district-service-delivery",
+        "navCount": 1,
+        "toggleCount": 1
+      },
+      "openState": {
+        "expanded": "true",
+        "label": "Close navigation",
+        "targetExists": true,
+        "targetHidden": false,
+        "targetIsSibling": true
+      },
+      "after": {
+        "path": "/practices",
+        "navCount": 2,
+        "toggleCount": 2,
+        "duplicateIds": [],
+        "relations": [
+          {
+            "label": "Open navigation",
+            "expanded": "false",
+            "visible": true,
+            "controls": "_r_0_",
+            "targetExists": true,
+            "targetCount": 1,
+            "targetIsSibling": true,
+            "targetOwner": "Three pillars.\nOne integrated vision."
+          },
+          {
+            "label": "Open navigation",
+            "expanded": "false",
+            "visible": false,
+            "controls": "_R_4anpfivb_",
+            "targetExists": true,
+            "targetCount": 1,
+            "targetIsSibling": true,
+            "targetOwner": "Strengthening district-level service delivery."
+          }
+        ],
+        "navs": [
+          {
+            "id": "_r_0_",
+            "hidden": true,
+            "visible": false,
+            "owner": "Three pillars.\nOne integrated vision."
+          },
+          {
+            "id": "_R_4anpfivb_",
+            "hidden": true,
+            "visible": false,
+            "owner": "Strengthening district-level service delivery."
+          }
+        ]
+      },
+      "opened": {
+        "expanded": "true",
+        "label": "Close navigation",
+        "targetHidden": false,
+        "targetOwner": "Three pillars.\nOne integrated vision."
+      },
+      "escaped": {
+        "focusedLabel": "Open navigation",
+        "focusedVisible": true,
+        "visibleExpanded": [
+          "false"
+        ]
+      }
+    },
+    {
+      "from": "/practices",
+      "to": "/about",
+      "initial": {
+        "path": "/practices",
+        "navCount": 1,
+        "toggleCount": 1
+      },
+      "openState": {
+        "expanded": "true",
+        "label": "Close navigation",
+        "targetExists": true,
+        "targetHidden": false,
+        "targetIsSibling": true
+      },
+      "after": {
+        "path": "/about",
+        "navCount": 2,
+        "toggleCount": 2,
+        "duplicateIds": [],
+        "relations": [
+          {
+            "label": "Open navigation",
+            "expanded": "false",
+            "visible": true,
+            "controls": "_r_0_",
+            "targetExists": true,
+            "targetCount": 1,
+            "targetIsSibling": true,
+            "targetOwner": "Connecting strategic thinking with institutional action."
+          },
+          {
+            "label": "Open navigation",
+            "expanded": "false",
+            "visible": false,
+            "controls": "_R_clfivb_",
+            "targetExists": true,
+            "targetCount": 1,
+            "targetIsSibling": true,
+            "targetOwner": "Three pillars.One integrated vision."
+          }
+        ],
+        "navs": [
+          {
+            "id": "_r_0_",
+            "hidden": true,
+            "visible": false,
+            "owner": "Connecting strategic thinking with institutional action."
+          },
+          {
+            "id": "_R_clfivb_",
+            "hidden": true,
+            "visible": false,
+            "owner": "Three pillars.One integrated vision."
+          }
+        ]
+      },
+      "opened": {
+        "expanded": "true",
+        "label": "Close navigation",
+        "targetHidden": false,
+        "targetOwner": "Connecting strategic thinking with institutional action."
+      },
+      "escaped": {
+        "focusedLabel": "Open navigation",
+        "focusedVisible": true,
+        "visibleExpanded": [
+          "false"
+        ]
+      }
+    }
+  ],
+  "instancesInspected": 8,
+  "runtimeErrors": [],
+  "consoleErrors": [],
+  "screenshot": "home-to-practices-390.png"
+}

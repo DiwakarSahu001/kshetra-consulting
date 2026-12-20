@@ -1,5 +1,22 @@
 
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Website Wireframes",
+  description:
+    "Explore five low-fidelity website template studies for institutional, knowledge, case study, fellowship and ecosystem content.",
+  alternates: { canonical: "/wireframes" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "Website Wireframes | Kshetra Consulting",
+    description:
+      "Explore five low-fidelity website template studies for institutional, knowledge, case study, fellowship and ecosystem content.",
+    url: "/wireframes",
+  },
+};
 
 const templates = [
   {
@@ -48,7 +65,7 @@ const templates = [
   },
   {
     number: "04",
-    name: "Fellowship & Leadership Portal",
+    name: "Fellowship/Cohort Portal",
     purpose: "Present the programme journey and guide applicants towards an expression of interest.",
     sections: [
       "Programme introduction and eligibility",
@@ -198,7 +215,7 @@ const previews = [
   { name: "Flagship Homepage", component: <HomepageWireframe /> },
   { name: "Knowledge Repository", component: <RepositoryWireframe /> },
   { name: "Case Study Engine", component: <CaseStudyWireframe /> },
-  { name: "Fellowship Portal", component: <FellowshipWireframe /> },
+  { name: "Fellowship/Cohort Portal", component: <FellowshipWireframe /> },
   { name: "Ecosystem Hub", component: <EcosystemWireframe /> },
 ];
 
@@ -216,6 +233,7 @@ export default function WireframesPage() {
             <Link href="/insights">Insights</Link>
             <Link href="/contact">Contact</Link>
           </nav>
+          <MobileNavigation />
         </div>
       </header>
 

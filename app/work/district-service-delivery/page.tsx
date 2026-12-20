@@ -1,6 +1,23 @@
 
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, CheckCircle2 } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "District Service Delivery Case Study",
+  description:
+    "An illustrative district service-delivery case study covering context, diagnosis, proposed intervention, delivery approach and indicators.",
+  alternates: { canonical: "/work/district-service-delivery" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "District Service Delivery Case Study | Kshetra Consulting",
+    description:
+      "An illustrative district service-delivery case study covering context, diagnosis, proposed intervention, delivery approach and indicators.",
+    url: "/work/district-service-delivery",
+  },
+};
 
 const stages = [
   ["01", "Institutional diagnosis", "Map departments, responsibilities, workflows and coordination dependencies."],
@@ -8,6 +25,9 @@ const stages = [
   ["03", "Intervention design", "Develop SOPs, ownership matrices, escalation paths and monitoring indicators."],
   ["04", "Delivery monitoring", "Track implementation milestones and review performance through structured feedback."],
 ];
+const diagnosticStages = stages.slice(0, 2);
+const interventionStages = stages.slice(2, 3);
+const deliveryStages = stages.slice(3);
 
 export default function DistrictCaseStudy() {
   return (
@@ -15,6 +35,7 @@ export default function DistrictCaseStudy() {
       <header className="border-b border-[#DCDDD5] px-6 py-5">
         <div className="mx-auto flex max-w-7xl justify-between">
           <Link href="/" className="text-xl font-bold">KSHETRA<span className="text-[#A66A43]">.</span> CONSULTING</Link>
+          <MobileNavigation />
           <Link href="/work" className="text-sm text-[#A66A43]">← All Work</Link>
         </div>
       </header>
@@ -50,8 +71,7 @@ export default function DistrictCaseStudy() {
             <h2 className="mt-4 text-3xl font-semibold">Understanding the delivery challenge.</h2>
           </div>
           <div className="space-y-5 leading-8 text-[#646A61]">
-            <p>Public programmes often involve multiple departments, field-level institutions and community stakeholders. Without clearly defined roles and coordination processes, implementation can become fragmented.</p>
-            <p>Typical diagnostic questions include: Where do handoffs fail? Which processes lack ownership? How is service quality monitored? What information is needed for timely decisions?</p>
+            <p>Public programmes often involve multiple departments, field-level institutions and community stakeholders.</p>
           </div>
         </div>
 
@@ -59,11 +79,24 @@ export default function DistrictCaseStudy() {
 
         <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr]">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A66A43]">02 / Intervention</p>
-            <h2 className="mt-4 text-3xl font-semibold">A structured delivery architecture.</h2>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A66A43]">02 / Problem</p>
+            <h2 className="mt-4 text-3xl font-semibold">Fragmented delivery and unclear coordination.</h2>
+          </div>
+          <div className="space-y-5 leading-8 text-[#646A61]">
+            <p>Without clearly defined roles and coordination processes, implementation can become fragmented.</p>
+          </div>
+        </div>
+
+        <div className="my-16 border-t border-[#DCDDD5]" />
+
+        <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr]">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A66A43]">03 / Diagnostic Framework</p>
+            <h2 className="mt-4 text-3xl font-semibold">Map roles, handoffs and information needs.</h2>
           </div>
           <div className="space-y-6">
-            {stages.map(([number, title, description]) => (
+            <p className="leading-8 text-[#646A61]">Typical diagnostic questions include: Where do handoffs fail? Which processes lack ownership? How is service quality monitored? What information is needed for timely decisions?</p>
+            {diagnosticStages.map(([number, title, description]) => (
               <div key={number} className="flex gap-5 border-b border-[#DCDDD5] pb-6">
                 <span className="text-sm text-[#A66A43]">{number}</span>
                 <div><h3 className="text-xl font-semibold">{title}</h3><p className="mt-2 leading-7 text-[#6B7067]">{description}</p></div>
@@ -76,7 +109,41 @@ export default function DistrictCaseStudy() {
 
         <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr]">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A66A43]">03 / Outcome Framework</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A66A43]">04 / Intervention</p>
+            <h2 className="mt-4 text-3xl font-semibold">Define roles, processes and escalation paths.</h2>
+          </div>
+          <div className="space-y-6">
+            {interventionStages.map(([number, title, description]) => (
+              <div key={number} className="flex gap-5 border-b border-[#DCDDD5] pb-6">
+                <span className="text-sm text-[#A66A43]">{number}</span>
+                <div><h3 className="text-xl font-semibold">{title}</h3><p className="mt-2 leading-7 text-[#6B7067]">{description}</p></div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="my-16 border-t border-[#DCDDD5]" />
+
+        <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr]">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A66A43]">05 / Delivery Approach</p>
+            <h2 className="mt-4 text-3xl font-semibold">Monitor implementation and review progress.</h2>
+          </div>
+          <div className="space-y-6">
+            {deliveryStages.map(([number, title, description]) => (
+              <div key={number} className="flex gap-5 border-b border-[#DCDDD5] pb-6">
+                <span className="text-sm text-[#A66A43]">{number}</span>
+                <div><h3 className="text-xl font-semibold">{title}</h3><p className="mt-2 leading-7 text-[#6B7067]">{description}</p></div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="my-16 border-t border-[#DCDDD5]" />
+
+        <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr]">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A66A43]">06 / Outcomes</p>
             <h2 className="mt-4 text-3xl font-semibold">How progress could be assessed.</h2>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">

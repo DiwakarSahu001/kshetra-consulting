@@ -5,17 +5,17 @@ Research basis: live website pages opened in the research browser on 20 December
 ## 01. YLAC
 
 - **Archetype:** Cohort-based leadership programme
-- **Official URL:** <https://theylacproject.com/cohort-led>
-- **Inspected:** Cohort-led page
+- **Official URL:** <https://theylacproject.com/>
+- **Inspected:** Homepage: hero carousel, programme index, mission and capability themes
 - **Templates:** T4
-- **Verification:** inaccessible
-- **Screenshots:** [01-ylac-cohort-desktop.png](./public/audit-evidence/01-ylac-cohort-desktop.png), [01-ylac-cohort-full.png](./public/audit-evidence/01-ylac-cohort-full.png), [01-ylac-cohort.png](./public/audit-evidence/01-ylac-cohort.png)
+- **Verification:** verified manually
+- **Screenshots:** [01-ylac-homepage-manual.png](./public/audit-evidence/01-ylac-homepage-manual.png)
 
-**Observed pattern.** The requested page did not load in the research browser. Its structure and calls to action could not be confirmed.
+**Observed pattern.** The homepage opens with a hero carousel that presents one programme at a time, for example The Artivist Fellowship, with a short audience-and-purpose description and an Explore button. Below it, a mission block founded in 2016 and a ‘Building Capacity to Lead Change’ section with icon-led capability themes follow. The navigation separates Programs & Fellowships, Projects & Initiatives and Open Applications, and five named programmes are listed with short descriptions. The PDF hypothesis of a cohort-led application CTA is only partly confirmed: each programme has an Explore call to action, but no apply button or cohort roadmap was seen on the homepage; Open Applications is in the navigation only.
 
-**Kshetra application.** Once accessible, assess whether cohort journey, selection criteria and participant outcomes can be grouped into a clear programme pathway.
+**Kshetra application.** Present Kshetra's programmes one at a time in a hero rail, each with an audience-and-purpose line and an Explore action, and keep applications as a separate navigation entry.
 
-**Rationale.** Kshetra's fellowship and capability work may benefit from a transparent participant journey, but the source evidence is unavailable.
+**Rationale.** This separates discovery from application and keeps a multi-programme organisation scannable.
 
 ## 02. The/Nudge
 
@@ -81,16 +81,16 @@ Research basis: live website pages opened in the research browser on 20 December
 
 - **Archetype:** Urban knowledge institution
 - **Official URL:** <https://iihs.co.in/>
-- **Inspected:** Homepage mega-navigation: Who we are, What we do, How we do it
-- **Templates:** T4
-- **Verification:** verified
+- **Inspected:** Access attempt: homepage blocked by Cloudflare (HTTP 403); no page section inspected
+- **Templates:** Not assigned (source inaccessible)
+- **Verification:** inaccessible
 - **Screenshots:** [06-iihs-desktop.png](./public/audit-evidence/06-iihs-desktop.png), [06-iihs-full.png](./public/audit-evidence/06-iihs-full.png), [06-iihs.png](./public/audit-evidence/06-iihs.png)
 
-**Observed pattern.** The navigation separates institutional identity, delivery domains and enabling structures. Under What We Do, practice, research, capacity development and digital learning are presented as complementary modes.
+**Observed pattern.** Playwright received HTTP 403 and displayed a Cloudflare interstitial. No website navigation or page structure was readable, so no structural observation is verified.
 
-**Kshetra application.** Explain Kshetra's mandate, service modes and operating capabilities as separate but connected layers.
+**Kshetra application.** No Kshetra adaptation assigned because the source page could not be inspected.
 
-**Rationale.** This makes a multidisciplinary organisation easier to understand without reducing work to a flat service list.
+**Rationale.** Any template mapping or adaptation would be unsupported by the available capture.
 
 ## 07. Tiffin
 
@@ -276,16 +276,16 @@ Research basis: live website pages opened in the research browser on 20 December
 
 - **Archetype:** Leadership and ideas institute
 - **Official URL:** <https://www.aspeninstitute.org/>
-- **Inspected:** Homepage navigation: work, impact areas, people, programmes and convenings
-- **Templates:** T1, T4
-- **Verification:** verified
+- **Inspected:** Access attempt: homepage blocked by Cloudflare (HTTP 403); no page section inspected
+- **Templates:** Not assigned (source inaccessible)
+- **Verification:** inaccessible
 - **Screenshots:** [19-aspen-desktop.png](./public/audit-evidence/19-aspen-desktop.png), [19-aspen-full.png](./public/audit-evidence/19-aspen-full.png), [19-aspen.png](./public/audit-evidence/19-aspen.png)
 
-**Observed pattern.** The navigation relates programmes, fellowships, events, seminars, centres and publications to broader impact areas. Separate people and support routes make institutional credibility and participation visible.
+**Observed pattern.** Playwright received HTTP 403 and displayed a Cloudflare interstitial. No website navigation or page structure was readable, so no structural observation is verified.
 
-**Kshetra application.** Map Kshetra offers to a few durable themes, with people, convenings and outputs linked back to those themes.
+**Kshetra application.** No Kshetra adaptation assigned because the source page could not be inspected.
 
-**Rationale.** Visitors can understand a broad portfolio through a small set of organising ideas.
+**Rationale.** Any template mapping or adaptation would be unsupported by the available capture.
 
 ## 20. Project DEEP
 
@@ -335,17 +335,17 @@ Research basis: live website pages opened in the research browser on 20 December
 ## 23. Samhita
 
 - **Archetype:** Impact ecosystem and corporate social impact intermediary
-- **Official URL:** <https://www.samhita.org/teams>
-- **Inspected:** Teams page
-- **Templates:** T4
-- **Verification:** inaccessible
-- **Screenshots:** [23-samhita-teams-desktop.png](./public/audit-evidence/23-samhita-teams-desktop.png), [23-samhita-teams-full.png](./public/audit-evidence/23-samhita-teams-full.png), [23-samhita-teams.png](./public/audit-evidence/23-samhita-teams.png)
+- **Official URL:** <https://samhita.org/>
+- **Inspected:** Homepage: livelihood ladder narrative, partner pathways, innovations, journeys and collaboratives
+- **Templates:** T5, T3
+- **Verification:** verified
+- **Screenshots:** [23-samhita-home-desktop.png](./public/audit-evidence/23-samhita-home-desktop.png), [23-samhita-home-full.png](./public/audit-evidence/23-samhita-home-full.png), [23-samhita-home.png](./public/audit-evidence/23-samhita-home.png)
 
-**Observed pattern.** The requested teams URL was inaccessible to the research browser, so team grouping and profile structure remain unconfirmed.
+**Observed pattern.** The homepage's numbered sections move from a livelihood need and impact overview through partner-specific pathways, three innovations, individual livelihood journeys and flagship collaboratives. Eight named livelihood rungs describe progression; partner sections give CSR leaders, foundations and philanthropists, government, financial institutions and employers distinct descriptions and actions. The collaboratives section explains a coalition model and presents named initiatives with outcome, funder and implementation-partner details. The assignment-listed /teams URL and the alternate /team/ URL both returned 404; no team grid or bios were available to inspect.
 
-**Kshetra application.** Pending direct inspection of team organisation and links to services.
+**Kshetra application.** Show Kshetra's work as a problem-to-outcome journey, with distinct entry points for different partners, clear advisory and delivery stages, and case examples for multi-party work.
 
-**Rationale.** A well-structured team view may show how Kshetra's multidisciplinary capabilities are assembled.
+**Rationale.** The homepage connects a staged systems-change narrative to partner-specific routes and collaborative examples, making T5 primary and supporting T3 through its systems-oriented case material.
 
 ## 24. Samagra Governance
 

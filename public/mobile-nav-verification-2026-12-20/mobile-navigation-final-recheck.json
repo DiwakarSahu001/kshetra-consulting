@@ -1,0 +1,97 @@
+{
+  "testedAt": "2026-12-20T12:10:47.746Z",
+  "browser": "Microsoft Edge via Playwright",
+  "server": "final isolated production build on port 3012",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "transitions": [
+    {
+      "from": "/",
+      "to": "/practices",
+      "dom": {
+        "navCount": 2,
+        "toggleCount": 2,
+        "duplicateIds": [],
+        "allControlsUnique": true,
+        "allTargetsOwnNav": true,
+        "visibleToggleCount": 1,
+        "hiddenRetainedInstances": 2
+      },
+      "open": {
+        "expanded": "true",
+        "targetShown": true
+      },
+      "escape": {
+        "focusReturned": true,
+        "expanded": "false"
+      }
+    },
+    {
+      "from": "/structural-audit",
+      "to": "/practices",
+      "dom": {
+        "navCount": 2,
+        "toggleCount": 2,
+        "duplicateIds": [],
+        "allControlsUnique": true,
+        "allTargetsOwnNav": true,
+        "visibleToggleCount": 1,
+        "hiddenRetainedInstances": 2
+      },
+      "open": {
+        "expanded": "true",
+        "targetShown": true
+      },
+      "escape": {
+        "focusReturned": true,
+        "expanded": "false"
+      }
+    },
+    {
+      "from": "/work/district-service-delivery",
+      "to": "/practices",
+      "dom": {
+        "navCount": 2,
+        "toggleCount": 2,
+        "duplicateIds": [],
+        "allControlsUnique": true,
+        "allTargetsOwnNav": true,
+        "visibleToggleCount": 1,
+        "hiddenRetainedInstances": 2
+      },
+      "open": {
+        "expanded": "true",
+        "targetShown": true
+      },
+      "escape": {
+        "focusReturned": true,
+        "expanded": "false"
+      }
+    },
+    {
+      "from": "/practices",
+      "to": "/about",
+      "dom": {
+        "navCount": 2,
+        "toggleCount": 2,
+        "duplicateIds": [],
+        "allControlsUnique": true,
+        "allTargetsOwnNav": true,
+        "visibleToggleCount": 1,
+        "hiddenRetainedInstances": 2
+      },
+      "open": {
+        "expanded": "true",
+        "targetShown": true
+      },
+      "escape": {
+        "focusReturned": true,
+        "expanded": "false"
+      }
+    }
+  ],
+  "instancesInspected": 8,
+  "runtimeErrors": []
+}

@@ -1,4 +1,21 @@
+import type { Metadata } from "next";
+import MobileNavigation from "@/app/components/MobileNavigation";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Fellowship Concept",
+  description:
+    "Explore the illustrative Kshetra Fellowship concept, including its development stages and focus areas.",
+  alternates: { canonical: "/fellowship" },
+  openGraph: {
+    type: "website",
+    siteName: "Kshetra Consulting",
+    title: "Fellowship Concept | Kshetra Consulting",
+    description:
+      "Explore the illustrative Kshetra Fellowship concept, including its development stages and focus areas.",
+    url: "/fellowship",
+  },
+};
 
 const stages = [
   { number: "01", title: "Explore", description: "Understand the programme, its focus areas and expected commitment." },
@@ -26,6 +43,7 @@ export default function FellowshipPage() {
             <Link href="/work">Our Work</Link>
             <Link href="/about">About</Link>
           </nav>
+          <MobileNavigation />
           <Link href="/contact" className="text-sm font-medium border border-[#263B32] px-4 py-2 rounded-full">Get in touch ↗</Link>
         </div>
       </section>
