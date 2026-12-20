@@ -175,7 +175,7 @@
       "slug": "tiffin-bdo",
       "requestedUrl": "https://tiffin.bdo.in/",
       "finalUrl": "https://tiffin.bdo.in/",
-      "status": "captured",
+      "status": "captured-and-text-verified",
       "error": null,
       "screenshots": [
         {
@@ -196,7 +196,13 @@
         }
       ],
       "httpStatus": 200,
-      "title": "The Indian Tiffin | International newsletter with expert insights on Indian trends"
+      "title": "The Indian Tiffin | International newsletter with expert insights on Indian trends",
+      "textInspection": {
+        "method": "Playwright DOM rendered body innerText and h1-h3 headings",
+        "status": "read",
+        "checkedAt": "2026-12-20T08:12:48.533Z",
+        "note": "Rendered body text and headings read; confirmed recurring content formats, past editions and subscribe route."
+      }
     },
     {
       "id": 8,
@@ -371,7 +377,7 @@
       "slug": "ispp",
       "requestedUrl": "https://www.ispp.org.in/",
       "finalUrl": "https://www.ispp.org.in/",
-      "status": "captured",
+      "status": "captured-and-text-verified",
       "error": null,
       "screenshots": [
         {
@@ -392,7 +398,13 @@
         }
       ],
       "httpStatus": 200,
-      "title": "Public Policy Courses India | PDM & Executive Programmes | ISPP"
+      "title": "Public Policy Courses India | PDM & Executive Programmes | ISPP",
+      "textInspection": {
+        "method": "Playwright DOM rendered body innerText and h1-h3 headings",
+        "status": "read",
+        "checkedAt": "2026-12-20T08:12:48.533Z",
+        "note": "Rendered body text and headings read; confirmed programme pathways, academic philosophy, leadership, faculty, placement, alumni, events and blogs."
+      }
     },
     {
       "id": 15,
@@ -455,7 +467,7 @@
       "slug": "orf",
       "requestedUrl": "https://www.orfonline.org/",
       "finalUrl": "https://www.orfonline.org/",
-      "status": "captured",
+      "status": "captured-and-text-verified",
       "error": null,
       "screenshots": [
         {
@@ -476,7 +488,13 @@
         }
       ],
       "httpStatus": 200,
-      "title": "Observer Research Foundation | Ideas | Forums | Leadership | Impact"
+      "title": "Observer Research Foundation | Ideas | Forums | Leadership | Impact",
+      "textInspection": {
+        "method": "Playwright DOM rendered body innerText and h1-h3 headings",
+        "status": "read",
+        "checkedAt": "2026-12-20T08:12:48.533Z",
+        "note": "Rendered body text and headings read; confirmed research updates, initiatives, publication content types, events and forums."
+      }
     },
     {
       "id": 18,
@@ -567,7 +585,7 @@
       "slug": "indus-action",
       "requestedUrl": "https://indusaction.org/the-what-how-of-our-work/",
       "finalUrl": "https://indusaction.org/the-what-how-of-our-work/",
-      "status": "captured",
+      "status": "captured-and-text-verified",
       "error": null,
       "screenshots": [
         {
@@ -588,7 +606,13 @@
         }
       ],
       "httpStatus": 200,
-      "title": "Our Model - Indus Action"
+      "title": "Our Model - Indus Action",
+      "textInspection": {
+        "method": "Playwright DOM rendered body innerText and h1-h3 headings",
+        "status": "read",
+        "checkedAt": "2026-12-20T08:12:48.533Z",
+        "note": "Rendered body text and headings read; confirmed three work pillars, product examples, protocols and partner call to action."
+      }
     },
     {
       "id": 22,

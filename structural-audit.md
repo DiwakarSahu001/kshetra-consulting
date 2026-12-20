@@ -96,16 +96,16 @@ Research basis: live website pages opened in the research browser on 20 December
 
 - **Archetype:** Business and policy newsletter
 - **Official URL:** <https://tiffin.bdo.in/>
-- **Inspected:** Homepage (page content unavailable to text inspection)
+- **Inspected:** Homepage: newsletter description, recurring content formats, past editions and subscription
 - **Templates:** T5
-- **Verification:** pending manual verification
+- **Verification:** verified
 - **Screenshots:** [07-tiffin-bdo-desktop.png](./public/audit-evidence/07-tiffin-bdo-desktop.png), [07-tiffin-bdo-full.png](./public/audit-evidence/07-tiffin-bdo-full.png), [07-tiffin-bdo.png](./public/audit-evidence/07-tiffin-bdo.png)
 
-**Observed pattern.** The browser returned an empty content shell, so newsletter structure, topics and subscription actions could not be confirmed.
+**Observed pattern.** The homepage explains the newsletter’s purpose, then groups its content into named recurring formats, including an economic update, M&A tracker, feature story, guest column and expert reel. It also exposes past editions and a subscribe route as separate ways to continue engaging.
 
-**Kshetra application.** Pending direct browser inspection; do not adapt a pattern from the current evidence.
+**Kshetra application.** Give Kshetra’s insight stream recurring, clearly named formats and make both archive browsing and subscription easy to find.
 
-**Rationale.** A newsletter can inform Kshetra's insight publishing, but there is no confirmed pattern to assess.
+**Rationale.** A format taxonomy helps visitors predict what they will get from an insight channel and choose how to engage.
 
 ## 08. BDO
 
@@ -201,16 +201,16 @@ Research basis: live website pages opened in the research browser on 20 December
 
 - **Archetype:** Public policy school
 - **Official URL:** <https://www.ispp.org.in/>
-- **Inspected:** Homepage (consent panel and programme content inspected)
+- **Inspected:** Homepage: programme pathways, academic philosophy, leadership, alumni and events
 - **Templates:** T4
-- **Verification:** pending manual verification
+- **Verification:** verified
 - **Screenshots:** [14-ispp-desktop.png](./public/audit-evidence/14-ispp-desktop.png), [14-ispp-full.png](./public/audit-evidence/14-ispp-full.png), [14-ispp.png](./public/audit-evidence/14-ispp.png)
 
-**Observed pattern.** The site presents a consent preferences panel with category-level choices and a reject option. The page loaded; programme structure requires a focused pass beyond the consent layer.
+**Observed pattern.** The homepage introduces its academic philosophy through named capability areas, then distinguishes full-time study, executive education and research centres. It also puts leadership and faculty credentials, placement and recruiter information, alumni voices, events and recent blogs into separate sections.
 
-**Kshetra application.** Keep privacy choices understandable and equally reachable; inspect programme pathways before applying any academic-site pattern.
+**Kshetra application.** For Kshetra’s learning offers, connect the learning model to programme options, practitioner credibility, participant journeys and related events.
 
-**Rationale.** The observed interaction affects access to all content, while programme-specific conclusions are not yet evidenced.
+**Rationale.** This lets prospective learners assess the educational approach and the institution behind it before taking an application step.
 
 ## 15. Global Governance Initiative
 
@@ -246,16 +246,16 @@ Research basis: live website pages opened in the research browser on 20 December
 
 - **Archetype:** Policy think tank and publisher
 - **Official URL:** <https://www.orfonline.org/>
-- **Inspected:** Homepage
+- **Inspected:** Homepage: research updates, initiatives, content types, events and forums
 - **Templates:** T1, T2
-- **Verification:** pending manual verification
+- **Verification:** verified
 - **Screenshots:** [17-orf-desktop.png](./public/audit-evidence/17-orf-desktop.png), [17-orf-full.png](./public/audit-evidence/17-orf-full.png), [17-orf.png](./public/audit-evidence/17-orf.png)
 
-**Observed pattern.** Playwright loaded the homepage and saved screenshots, but the page structure was not reviewed closely enough to support a specific pattern claim.
+**Observed pattern.** The homepage pairs a dated stream of research updates with topic-based initiatives and programme/centre routes. It separately presents events and forums, while the footer groups publications by content type, such as commentaries, issue briefs, reports, papers, books and monitors.
 
-**Kshetra application.** Inspect topic, publication and author navigation before adapting a pattern.
+**Kshetra application.** Organise Kshetra’s knowledge by both topic and output format, with events and convenings discoverable alongside the research they support.
 
-**Rationale.** The assigned templates imply both institutional and research patterns; a focused manual review is still needed.
+**Rationale.** Visitors can browse by the issue they care about or by the kind of evidence they need, while the update stream signals current work.
 
 ## 18. IMPRI
 
@@ -306,16 +306,16 @@ Research basis: live website pages opened in the research browser on 20 December
 
 - **Archetype:** Public systems and social protection organisation
 - **Official URL:** <https://indusaction.org/the-what-how-of-our-work/>
-- **Inspected:** The What, How of Our Work
+- **Inspected:** Our Model: three pillars, product examples, protocols and partner call to action
 - **Templates:** T3
-- **Verification:** pending manual verification
+- **Verification:** verified
 - **Screenshots:** [21-indus-action-desktop.png](./public/audit-evidence/21-indus-action-desktop.png), [21-indus-action-full.png](./public/audit-evidence/21-indus-action-full.png), [21-indus-action.png](./public/audit-evidence/21-indus-action.png)
 
-**Observed pattern.** Playwright loaded the requested page and saved screenshots, but its work framework was not reviewed closely enough to support a specific pattern claim.
+**Observed pattern.** The page organises the model into open-source technology, process re-engineering, and citizen-centric research and insights. Under technology it distinguishes deployable products from reusable protocols, while the other pillars explain administrative improvements and research outputs; a partner invitation follows the model.
 
-**Kshetra application.** Inspect the page directly before mapping its work model to Kshetra.
+**Kshetra application.** Describe Kshetra’s method as a small set of linked pillars, then show concrete tools, processes and evidence beneath each one.
 
-**Rationale.** A verified work model could inform how Kshetra connects problem definition, delivery and outcomes.
+**Rationale.** The layered structure turns a broad operating model into understandable capabilities and examples without collapsing them into a generic service list.
 
 ## 22. Dalberg
 
